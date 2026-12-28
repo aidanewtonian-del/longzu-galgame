@@ -1,7 +1,0 @@
-# Keep source and resources byte-identical to the tested Windows build.
-* -text
-*.png binary
-*.ico binary
-*.mp3 binary
-*.mp4 binary
-*.dll binary
