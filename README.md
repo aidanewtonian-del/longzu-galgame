@@ -1,6 +1,6 @@
-# 潮声未晚 · After the Tide
+# 龙族galgame
 
-**中文视觉小说　/　Windows x64　/　试玩版 0.5**
+**《潮声未晚》　/　中文视觉小说　/　Windows x64　/　试玩版 0.5**
 
 [下载 Windows 离线试玩包（168 MiB）](https://github.com/aidanewtonian-del/after-the-tide/releases/download/v0.5/After-the-Tide-0.5-Windows-x64.zip)　·　[版本说明](https://github.com/aidanewtonian-del/after-the-tide/releases/tag/v0.5)　·　[写下试玩感想](https://github.com/aidanewtonian-del/after-the-tide/issues/new?template=01-feedback.yml)　·　[报告故障](https://github.com/aidanewtonian-del/after-the-tide/issues/new?template=02-bug.yml)
 
