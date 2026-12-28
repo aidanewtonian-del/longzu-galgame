@@ -2,7 +2,7 @@
 
 **《潮声未晚》　/　中文视觉小说　/　Windows x64　/　试玩版 0.5**
 
-[下载 Windows 离线试玩包（168 MiB）](https://github.com/aidanewtonian-del/after-the-tide/releases/download/v0.5/After-the-Tide-0.5-Windows-x64.zip)　·　[版本说明](https://github.com/aidanewtonian-del/after-the-tide/releases/tag/v0.5)　·　[写下试玩感想](https://github.com/aidanewtonian-del/after-the-tide/issues/new?template=01-feedback.yml)　·　[报告故障](https://github.com/aidanewtonian-del/after-the-tide/issues/new?template=02-bug.yml)
+[下载 Windows 离线试玩包（168 MiB）](https://github.com/aidanewtonian-del/longzu-galgame/releases/download/v0.5/After-the-Tide-0.5-Windows-x64.zip)　·　[版本说明](https://github.com/aidanewtonian-del/longzu-galgame/releases/tag/v0.5)　·　[写下试玩感想](https://github.com/aidanewtonian-del/longzu-galgame/issues/new?template=01-feedback.yml)　·　[报告故障](https://github.com/aidanewtonian-del/longzu-galgame/issues/new?template=02-bug.yml)
 
 ![绘梨衣站在东京塔前的夕照里，头顶一只小黄鸭](docs/title.png)
 
@@ -35,8 +35,8 @@
 
 ## 想听听你的体验
 
-- [分享感想或建议](https://github.com/aidanewtonian-del/after-the-tide/issues/new?template=01-feedback.yml)　哪一幕让你停了下来？有没有一个选项，你想了很久才按下去？
-- [报告故障](https://github.com/aidanewtonian-del/after-the-tide/issues/new?template=02-bug.yml)　请写清版本、启动方式和出错前的操作。也可以先看看[已有反馈](https://github.com/aidanewtonian-del/after-the-tide/issues)。
+- [分享感想或建议](https://github.com/aidanewtonian-del/longzu-galgame/issues/new?template=01-feedback.yml)　哪一幕让你停了下来？有没有一个选项，你想了很久才按下去？
+- [报告故障](https://github.com/aidanewtonian-del/longzu-galgame/issues/new?template=02-bug.yml)　请写清版本、启动方式和出错前的操作。也可以先看看[已有反馈](https://github.com/aidanewtonian-del/longzu-galgame/issues)。
 
 Issues 里的内容是公开的。请把结局细节留在正文，标题用「含剧透」提醒其他玩家。截图前请遮住账号和个人信息，不要上传存档或私人素材。
 
