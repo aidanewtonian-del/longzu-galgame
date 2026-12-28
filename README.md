@@ -2,7 +2,7 @@
 
 **《潮声未晚》　/　中文视觉小说　/　Windows x64　/　试玩版 0.5**
 
-[下载 Windows 离线试玩包（168 MiB）](https://github.com/aidanewtonian-del/longzu-galgame/releases/download/v0.5/After-the-Tide-0.5-Windows-x64.zip)　·　[版本说明](https://github.com/aidanewtonian-del/longzu-galgame/releases/tag/v0.5)　·　[写下试玩感想](https://github.com/aidanewtonian-del/longzu-galgame/issues/new?template=01-feedback.yml)　·　[报告故障](https://github.com/aidanewtonian-del/longzu-galgame/issues/new?template=02-bug.yml)
+[下载 龙族galgame.zip（Windows x64，168 MiB）](https://aidanewtonian-del.github.io/longzu-galgame/)　·　[GitHub 直链](https://github.com/aidanewtonian-del/longzu-galgame/releases/download/v0.5/longzu-galgame.zip)　·　[版本说明](https://github.com/aidanewtonian-del/longzu-galgame/releases/tag/v0.5)　·　[写下试玩感想](https://github.com/aidanewtonian-del/longzu-galgame/issues/new?template=01-feedback.yml)　·　[报告故障](https://github.com/aidanewtonian-del/longzu-galgame/issues/new?template=02-bug.yml)
 
 ![绘梨衣站在东京塔前的夕照里，头顶一只小黄鸭](docs/title.png)
 
@@ -12,8 +12,8 @@
 
 ## 第一次来玩
 
-1. 下载上方的 `After-the-Tide-0.5-Windows-x64.zip`，把整个文件夹解压到可写的位置。
-2. 双击 `潮声未晚.exe`，选择「开始故事」。默认进入东京篇。第一次点击后开始播放音乐，本版没有角色配音。
+1. 下载 `龙族galgame.zip`，完整解压后打开 `龙族galgame` 文件夹。GitHub 直链保存为 `longzu-galgame.zip`，两个压缩包的内容完全相同。
+2. 双击 `龙族galgame.exe`，选择「开始故事」。默认进入东京篇。第一次点击后开始播放音乐，本版没有角色配音。
 3. 遇到调频时，可以拖动刻度寻找信号，也可以点「自动调频」再接通。读完结局后，可以重选分歧。
 
 **东京篇**有四次选择、三个结局和一段后日谈。部分片段只会在下一次旅途中出现。主菜单的「夏日回忆」里有十张场景和十二页可以跨周目收集的手记。
@@ -43,9 +43,9 @@ Issues 里的内容是公开的。请把结局细节留在正文，标题用「�
 ## 运行与存档
 
 - 桌面版使用 Microsoft Edge WebView2。请保留 `game`、`runtime` 和启动器的相对位置。下载后可以离线游玩。
-- 桌面存档和导入的图片保存在游戏旁的 `玩家数据` 目录。更新前请退出游戏并备份此目录。
+- 桌面存档和导入的图片保存在游戏旁的 `玩家数据` 目录。更新前请退出游戏并备份此目录。换用新文件夹时，首次启动前将备份副本放在 `龙族galgame.exe` 旁。
 - 如果只想读故事，也可以用 Edge 或 Chrome 打开 `game/index.html`。浏览器和桌面版各自保存进度。
-- 如果需要核对下载，试玩压缩包的 SHA-256 为 `95a4886bdba5a17550ff6bf76832a1423503fef673291de42ebf5504fd83d1a3`。
+- 如果需要核对下载，试玩压缩包的 SHA-256 为 `f14f42e2623bb4b2823ede74be026e155f828b5a859203cc74fcfa46cea56981`。
 
 <details>
 <summary>从源码运行、编译与测试</summary>

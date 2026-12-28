@@ -16,7 +16,8 @@ New-Item -ItemType Directory -Path $work -Force | Out-Null
 $out=Join-Path $work ("build-"+$Mode+"-"+(Get-Date -Format 'yyyyMMdd-HHmmss-fff'))
 New-Item -ItemType Directory -Path $out | Out-Null
 $source="$PSScriptRoot\Tide.cs"
-$exe="$out\潮声未晚.exe"
+$exeName='龙族galgame.exe'
+$exe=Join-Path $out $exeName
 $flags=@('/nologo','/codepage:65001','/target:winexe','/platform:x64','/optimize+',"/win32icon:$project\favicon.ico","/win32manifest:$PSScriptRoot\tide.manifest",'/r:System.dll','/r:System.Core.dll','/r:System.Windows.Forms.dll','/r:System.Drawing.dll',"/r:$runtime\Microsoft.Web.WebView2.Core.dll","/r:$runtime\Microsoft.Web.WebView2.WinForms.dll","/out:$exe")
 if($test) {
  Copy-Item -LiteralPath $project -Destination "$out\game" -Recurse
@@ -36,9 +37,10 @@ if($test) {
 & $csc @flags $source
 if($LASTEXITCODE -ne 0){throw '编译失败'}
 if(!$test){
- Copy-Item -LiteralPath $exe -Destination "$root\潮声未晚.exe" -Force
- if((Get-FileHash -LiteralPath $exe).Hash -ne (Get-FileHash -LiteralPath "$root\潮声未晚.exe").Hash){throw '发布校验失败'}
- Write-Output "发布成功 $root\潮声未晚.exe"
+ $target=Join-Path $root $exeName
+ Copy-Item -LiteralPath $exe -Destination $target -Force
+ if((Get-FileHash -LiteralPath $exe).Hash -ne (Get-FileHash -LiteralPath $target).Hash){throw '发布校验失败'}
+ Write-Output "发布成功 $target"
  return
 }
 $count=if($Mode -in @('TestCast','TestStory')){2}else{1}

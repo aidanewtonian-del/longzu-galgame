@@ -8,9 +8,9 @@ using System.Windows.Forms;
 using Microsoft.Web.WebView2.Core;
 using Microsoft.Web.WebView2.WinForms;
 
-[assembly: AssemblyTitle("潮声未晚")]
+[assembly: AssemblyTitle("龙族galgame")]
 [assembly: AssemblyDescription("潮声未晚 · 离线视觉小说")]
-[assembly: AssemblyProduct("潮声未晚")]
+[assembly: AssemblyProduct("龙族galgame")]
 [assembly: AssemblyVersion("1.0.0.0")]
 [assembly: AssemblyFileVersion("1.0.5.0")]
 
