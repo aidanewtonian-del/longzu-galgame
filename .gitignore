@@ -1,0 +1,46 @@
+# This working directory also contains local production material.
+# Publish only the game, its runtime, selected tests and player-facing documentation.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/.github/
+!/docs/
+!/game/
+!/runtime/
+!/开发工程/
+/开发工程/*
+!/开发工程/启动器/
+!/开发工程/验证/
+/开发工程/验证/*
+!/开发工程/验证/check.py
+!/开发工程/验证/finallinks.py
+!/开发工程/验证/test.py
+!/开发工程/验证/character_test.py
+!/开发工程/验证/journal_test.py
+!/开发工程/验证/poses_test.py
+!/开发工程/验证/switchcheck.py
+!/开发工程/验证/v04-save.json
+!/开发工程/验证/frame-test.mp4
+
+# Never include real WebView profiles, generated builds, imports or credentials.
+玩家数据/
+WebView2/
+__pycache__/
+.venv/
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.pyc
+*.lnk
+*.exe
+*.zip
+*.apk
+*.dat
+*.log
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store

@@ -1,0 +1,57 @@
+/* Tokyo memory album */
+.photos.tokyoPhotos{grid-template-columns:repeat(12,minmax(0,1fr));gap:14rem 16rem}
+.tokyoPhotos .photo{grid-column:span 4}
+.tokyoPhotos .photo:nth-child(n+7){grid-column:span 3}
+.tokyoPhotos .photo>img{object-position:50% 30%}
+#journal{height:505rem;padding-top:2rem}
+.leafBook{position:relative;height:421rem;isolation:isolate;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;border:7rem solid #913845;border-radius:7rem 14rem 14rem 7rem;background:#fffaf1;box-shadow:0 7rem 12rem #3a152526,inset 0 0 0 1rem #a87058}
+.leafBook:before,.leafBook:after{content:'';position:absolute;inset:6rem;pointer-events:none;border:1rem solid #af897562;border-radius:3rem}
+.leafBook:after{inset:0 auto 0 50%;transform:translateX(-50%);width:92rem;border:none;background:linear-gradient(90deg,transparent,#9765391c 27%,#653b2647 49%,#f8ebcd 50%,#9f786035 53%,transparent)}
+.leafBook section{padding:29rem 50rem 28rem 49rem;min-width:0;background:radial-gradient(ellipse at center,#fffeef,#fff7e7bf);z-index:-1}
+.leafBook aside{position:relative;display:grid;place-items:center;background:repeating-linear-gradient(90deg,#9138450b 0 1rem,transparent 1rem 23rem),repeating-linear-gradient(0deg,#91384509 0 1rem,transparent 1rem 23rem),#fff5e8}
+.leafDate{display:flex;align-items:center;gap:16rem;height:33rem;color:#9e4741;font:19rem Georgia,var(--kai);letter-spacing:2.5rem}
+.noteDuck{width:32rem;height:32rem;object-fit:contain}
+.leafDate i{flex:1;height:1rem;background:#b16a5d54}
+.leafDate span{font:italic 21rem Georgia}
+.leafBook h3{font:42rem/1.25 var(--kai);margin:11rem 0 10rem;letter-spacing:4rem;color:#802f39}
+.handwriting{height:231rem;background:repeating-linear-gradient(180deg,transparent 0 44rem,#a18a7252 44rem 45rem)}
+.handwriting p{margin:0;font:25rem/45rem var(--kai);color:#243854;letter-spacing:1.3rem}
+.leafPrint{position:relative;width:477rem;height:333rem;padding:13rem 13rem 0;display:flex;flex-direction:column;justify-content:flex-start;transform:rotate(2.2deg);box-shadow:0 5rem 14rem #47210e38,0 0 1rem #73452775;background:#fffefa;transition:transform .22s}
+button.leafPrint:hover,button.leafPrint:focus-visible{transform:rotate(0) translateY(-4rem)}
+.leafPrint:before{content:'';position:absolute;z-index:1;left:160rem;top:-13rem;width:150rem;height:31rem;transform:rotate(-4deg);background:repeating-linear-gradient(-45deg,#dd74728a 0 6rem,#ffafa980 6rem 12rem);border-block:1rem solid #fff6ee78}
+.leafPicture{position:relative;width:100%;height:263rem;overflow:hidden}
+.leafPicture .castComposition .cast-standard{height:112%}
+.leafPicture[data-pose=reach] .castComposition .cast-standard{height:100%;top:0}
+.leafPrint strong{font:23rem/55rem var(--kai);letter-spacing:3rem;color:#354462}
+.leafPrint>.ic{position:absolute;bottom:20rem;right:21rem;font-size:16rem;color:#94514e}
+.leafPrint.absent{background:#e8ddca6b;box-shadow:none;border:2rem dashed #ae9476a6;place-items:center;justify-content:center}
+.leafPrint.absent>.ic{position:static;font-size:37rem;color:#af9085}
+.leafPrint.absent strong{font-size:20rem;color:#876d60}
+.leafTabs{height:82rem;display:flex;gap:10rem;justify-content:space-between;align-items:center}
+.leafTab{height:44rem;min-width:63rem;border:1rem dashed #bba38c;border-radius:3rem;color:#8b7665;background:#fff9f3;gap:5rem}
+.leafTab span{font:italic 20rem Georgia;letter-spacing:1rem}
+.leafTab .ic{font-size:13rem}
+.leafTab.earned{color:#233c5b;border:1rem solid #b89680;background:#fffefa}
+.leafTab:hover,.leafTab[aria-pressed=true]{background:#a63747;color:white;border-color:#a63747}
+.leafTabs button.round{color:#a63747;background:#fffcf4;box-shadow:none;border:1rem solid #bd998299}
+.leafTabs button.round:hover{background:#a63747;color:white}
+.leafTabs button.round:first-child{transform:rotate(180deg)}
+#journalFrame{position:absolute;inset:0}
+#viewer #journalFrame .castComposition>img.cast-standard:last-child{max-width:none;height:99%;top:1%}
+#viewer:has(#journalFrame) .round{opacity:.9}
+.sheet:has(#journal),.sheet:has(.prefs){animation:appear .16s}
+#stage.tokyo #girl[data-pose=pencil] img.cast-standard{height:106%;top:2%}
+#stage.tokyo #girl[data-pose=reach] img.cast-standard{height:113%;top:1.5%}
+#stage.tokyo #girl[data-pose=front] img.cast-standard{height:115%;top:2%}
+#stage.tokyo #girl[data-pose=seaPhoto] img.cast-standard{height:117%;top:2.6%}
+#stage.tokyo #girl[data-pose=bow] img.cast-standard{height:108%}
+#portraitStage:is([data-pose=pencil],[data-pose=reach]) #portraitHero{height:105%}
+.sheet header button.quickSlot{font:18rem var(--song);padding:10rem 18rem;border:1rem solid #bb998b;border-radius:3rem;color:#873748;margin-left:28rem;letter-spacing:1rem}
+.sheet header button.quickSlot:not(:disabled):hover{color:white;background:#963645}
+.prefs label{margin-bottom:16rem}
+.prefs>div:first-child .actionRow{margin-top:27rem;gap:12rem;justify-content:space-between}
+.prefs>div:first-child .flat{flex:1;padding:13rem 0;white-space:nowrap;letter-spacing:1.5rem}
+.prefs>div:first-child .flat:last-child{flex:1.38}
+.keys .actionRow{margin-top:32rem}
+#sample{margin-top:26rem;padding:19rem 26rem}
+#ask small{font:20rem var(--song);color:#76665f}

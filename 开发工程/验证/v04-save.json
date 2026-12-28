@@ -1,0 +1,10 @@
+{
+  "shiosai.tokyo.v1.ends": "{\"true\":{\"path\":[\"first\",\"truth\",\"tower\",\"festival\",\"apple\",\"record\",\"signal\",\"people\",\"call\",\"last\",\"open\",\"knock\",\"voice2\",\"voices\",\"lift\",\"back\",\"safe\",\"sun\",\"true\"],\"n\":19,\"step\":\"line\",\"freq\":817,\"at\":1798305624075}}",
+  "shiosai.tokyo.v1.slot4": "{\"path\":[\"first\",\"truth\",\"tower\",\"festival\",\"apple\",\"record\",\"signal\",\"people\",\"call\",\"last\",\"open\",\"knock\",\"voice2\",\"voices\",\"lift\",\"back\",\"safe\",\"sun\",\"true\"],\"n\":19,\"step\":\"line\",\"freq\":817,\"at\":1798305624075}",
+  "shiosai.v1.config": "{\"vol\":43,\"mute\":true,\"rate\":0,\"delay\":22,\"scale\":29,\"effect\":false,\"sfx\":true}",
+  "shiosai.tokyo.v1.slot2": "{\"path\":[\"first\",\"truth\",\"tower\",\"festival\",\"apple\"],\"n\":9,\"step\":\"pick\",\"freq\":790,\"at\":1798305623804}",
+  "shiosai.tokyo.v1.art": "{\"cover\":true,\"town\":true,\"tower\":true,\"fair\":true,\"date\":true,\"night\":true,\"storm\":true,\"rescue\":true,\"sunrise\":true}",
+  "shiosai.tokyo.v1.slot1": "{\"path\":[\"first\"],\"n\":3,\"step\":\"line\",\"freq\":790,\"at\":1798305623714}",
+  "shiosai.tokyo.v1.slot3": "{\"path\":[\"first\",\"truth\",\"tower\",\"festival\",\"apple\",\"record\",\"signal\",\"people\",\"call\"],\"n\":12,\"step\":\"tune\",\"freq\":817,\"at\":1798305623975}",
+  "shiosai.tokyo.v1.auto": "{\"path\":[\"first\",\"truth\",\"tower\",\"festival\",\"apple\",\"record\",\"signal\",\"people\",\"call\",\"last\",\"open\",\"knock\",\"voice2\",\"voices\",\"lift\",\"back\",\"safe\",\"sun\",\"true\"],\"n\":19,\"step\":\"line\",\"freq\":817,\"at\":1798305624075}"
+}

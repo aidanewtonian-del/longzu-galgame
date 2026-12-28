@@ -1,0 +1,47 @@
+name: 故障与显示问题
+description: 反馈无法启动、读档异常、文字遮挡、声音或操作问题。
+title: "【故障】"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请用一句话概括问题。涉及结局时请在标题开头标注【含剧透】，具体情节写进正文。
+        这里的内容会公开。截图前请遮住姓名、账号、文件路径和私人图片，切勿上传整个玩家数据目录。
+  - type: input
+    id: environment
+    attributes:
+      label: 游戏版本与运行环境
+      placeholder: 例如 0.5，Windows 11，双击 exe 启动，1920×1080，125% 缩放
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 发生前做了哪些操作？
+      description: 可以从篇章、场景或最近一次读档写起。记不清时，写出最后看到的画面即可。
+      placeholder: |
+        1. 进入……
+        2. 点击……
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际发生了什么？
+      description: 可以粘贴去掉个人信息的报错文字或附图。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 原本希望看到什么？
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: 能重复遇到这个问题吗？
+      options:
+        - 每次都会
+        - 有时会
+        - 只遇到一次
+        - 尚未尝试

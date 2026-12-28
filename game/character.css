@@ -1,0 +1,70 @@
+/* Artwork selector. All image URLs come from the user's local picker or the built-in set. */
+#mainMenu{top:411rem;gap:8rem}
+#mainMenu button{height:60rem}
+#stage.newCover #title{background:radial-gradient(ellipse 46% 75% at 21% 48%,#fffaf4e8,#fff6ede0 34%,#fff6e88f 64%,transparent 92%),linear-gradient(0deg,#142a4975,transparent 14%)}
+#girl.cover img,#girl.finalArt img{left:72%;height:113%;top:6%}
+#girl .cast-frame{top:4%;height:64%;max-width:88%;object-fit:contain;width:auto;border:6rem solid #fffaf0;box-shadow:0 16rem 45rem #0b102f61;outline:1rem solid #a98775;outline-offset:-4rem;border-radius:3rem;background:#14273e}
+#girl.cover .cast-frame,#girl.finalArt .cast-frame{top:11%;height:79%;max-width:49%;object-fit:cover;object-position:50% 28%;transform:translateX(-50%) rotate(2deg)}
+#girl.cover .cast-stand,#girl.finalArt .cast-stand{max-width:61%;object-fit:contain;object-position:center top}
+.castComposition{position:relative;display:block;width:100%;height:100%;overflow:hidden;flex:none;container-type:size}
+.castComposition>img:first-child,.castEditor #castStage>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.castComposition>img:last-child{display:block;position:absolute;top:3%;left:50%;height:125%;width:auto;max-width:95%;object-fit:contain;object-position:center top;transform:translateX(-50%);filter:drop-shadow(0 1cqh 2cqh #150b3244)}
+.castComposition>img.cast-frame:last-child{top:5%;height:90%;max-width:88%;object-fit:cover;object-position:50% 28%;border:.8cqh solid #fff7e7;background:#0f2743;box-shadow:0 1cqh 4cqh #0b1d3077}
+.castComposition.cover>img:last-child{left:68%;max-width:55%}
+.castComposition.cover>img.cast-frame:last-child{top:9%;height:82%;max-width:52%;transform:translateX(-50%) rotate(2deg)}
+.castComposition.storm>img:last-child,.castComposition.rescue>img:last-child{filter:brightness(.94) drop-shadow(0 1cqh 2cqh #99e0ff80)}
+.castComposition.sunrise>img:first-child{filter:sepia(.18) brightness(1.1)}
+.saveText .castComposition{width:134rem;height:83rem;border-radius:3rem}
+.route .castComposition,.song .castComposition{width:auto;aspect-ratio:1.78;border-radius:3rem}
+#viewer .castComposition img:last-child{width:auto;height:125%}
+#viewer .castComposition img.cast-frame:last-child{height:90%}
+#viewer .castComposition.cover img.cast-frame:last-child{height:82%}
+.castEditor{display:grid;grid-template-columns:582rem 1fr;gap:48rem;height:486rem;padding-top:8rem}
+#castStage{position:relative;width:582rem;aspect-ratio:16/9;overflow:hidden;border-radius:5rem;box-shadow:0 6rem 18rem #28395826;outline:1rem solid #c6af99}
+#castCaption{display:flex;align-items:center;justify-content:space-between;margin:20rem 0 12rem}
+#castCaption b{font:23rem var(--song);letter-spacing:3rem}
+#castCaption span{font-size:18rem;color:#a7473f}
+#castInfo{font-size:18rem;line-height:1.8;color:#56636f;text-wrap:pretty}
+#castInfo strong{color:#1a3e57;font-weight:500;margin-right:10rem}
+.castField{display:flex;align-items:center;gap:20rem;font:22rem var(--song);letter-spacing:2rem}
+.castField input{flex:1;min-width:0;border:1rem solid #c3a992;background:#fffcf6cf;border-radius:4rem;padding:12rem 18rem;user-select:text;font:22rem 'Microsoft YaHei UI',sans-serif}
+#castTabs{display:flex;gap:36rem;border-bottom:1rem solid #ddc8b9;margin:21rem 0 18rem}
+#castTabs button{height:50rem;font:23rem var(--song);letter-spacing:2rem;border-bottom:3rem solid transparent}
+#castTabs button.chosen,#castTabs button:hover{color:var(--coral);border-color:var(--coral)}
+#castSlots{display:grid;grid-template-columns:repeat(4,1fr);gap:12rem}
+#castSlots button{display:flex;flex-direction:column;overflow:hidden;height:163rem;min-width:0;border:1rem dashed #b2a397;border-radius:5rem;background:#fffbf2a5;justify-content:space-between}
+#castSlots button.chosen{border:2rem solid var(--coral);background:#fce8da80;box-shadow:0 3rem 10rem #f3c3b16e}
+#castSlots button:hover{border-color:var(--coral);background:#ffeade}
+#castSlots i{font:30rem/113rem var(--song);color:#b9917d}
+#castSlots img{height:114rem;width:100%;object-fit:contain;background:repeating-linear-gradient(45deg,#f0eae1 0 8rem,#f6eee6 8rem 16rem)}
+#castSlots b{font:20rem/45rem var(--song);letter-spacing:2rem;color:#284965}
+#castSlots button.chosen b{color:var(--coral)}
+#castControls{display:flex;align-items:center;gap:16rem;margin-top:23rem}
+#castControls .flat{font-size:20rem;gap:10rem;padding:13rem 20rem}
+#castHint{font-size:18rem;line-height:1.6;color:#64676c;margin-top:17rem}
+#castHint.castError{color:#a53532}
+#castBottom{display:flex;gap:16rem;align-items:center;border-top:1rem solid #c6a18387;padding-top:21rem}
+#castBottom>div{margin-right:auto}
+.delink{font-size:18rem;color:#824e46;letter-spacing:1rem;padding:8rem}
+.delink:hover{color:var(--coral);text-decoration:underline}
+#castControls{gap:11rem}
+#castControls .flat{font-size:20rem;min-width:0;padding:14rem 18rem}
+#castControls .delink{padding:6rem 3rem}
+#ask .paper#clipPanel{width:1170rem;padding:30rem 47rem}
+#clipPanel header{display:flex;align-items:center;justify-content:space-between;height:48rem;margin-bottom:18rem}
+#clipPanel header h2{font:31rem var(--song);margin:0;letter-spacing:3rem}
+#clipPanel header span{margin-left:auto;margin-right:22rem;color:#76645c;font:20rem var(--song)}
+#clipPanel .round{font-size:15rem;width:40rem;height:40rem;background:#1a3552}
+#clipPanel .round:hover{background:#a63d43;color:#fff}
+#clipPicture{position:relative;width:1074rem;height:492rem;background:#101b29;border-radius:5rem;overflow:hidden}
+#clipPicture video{display:block;width:100%;height:100%;object-fit:contain}
+#clipMask{position:absolute;pointer-events:none;top:50%;transform:translateY(-50%);border:2rem solid #ffedcf;outline:1900rem solid #0c1528b0}
+#clipPanel .clipLine{display:flex;align-items:center;gap:22rem;margin-top:18rem;justify-content:space-between}
+#clipPanel input{accent-color:#ae4942;cursor:pointer;margin:0;height:32rem}
+#clipPanel .flat{padding:11rem 20rem;min-width:112rem}
+#clipTime{flex:1}
+#clipFocus{width:360rem}
+#clipStamp{text-align:right;font:20rem Georgia;font-variant-numeric:tabular-nums;min-width:202rem}
+#clipDetail{display:flex;align-items:center;gap:22rem;color:#76645c;font-size:18rem}
+#clipPanel .flat.primary{min-width:185rem}
+
